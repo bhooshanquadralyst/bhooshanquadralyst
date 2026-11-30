@@ -15,11 +15,6 @@ Hi, I'm Bhooshan Pandre
 - 🚀 [From Telecom to Tech: My Journey as a Software Developer](https://medium.com/@bhooshanpandre200/from-telecom-to-tech-the-journey-of-software-developer-bhooshan-pandre-e4ccadb40b11?sharedUserId=bhooshanpandre200)
 - 🌐 [Official Portfolio](https://bhooshan-pandre.web.app)
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=bhooshanquadralyst&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=bhooshanquadralyst&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=bhooshanquadralyst&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
 ---
 [![](https://visitcount.itsvg.in/api?id=bhooshanquadralyst&icon=0&color=0)](https://visitcount.itsvg.in)
 
