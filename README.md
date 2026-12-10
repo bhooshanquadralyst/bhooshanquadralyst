@@ -1,24 +1,26 @@
-# 💫 About Me:
-Hi, I'm Bhooshan Pandre
-🔭 I’m currently working on quadralyst Pvt. Ltd.<br>I'm working on Web and mobile application development using Angular, Firebase, TypeScript, Ionic, HTML, and SCSS, with a strong focus on clean code and reliable system behavior.<br>👯 I’m looking to collaborate on<br>Web applications, mobile apps, open-source projects, startup ideas, and learning-based initiatives where practical problem-solving and teamwork are valued.<br>🤝 I’m looking for help with<br>Application architecture, performance optimization, backend integration, UI/UX improvements, career guidance, and scaling applications for real-world usage.<br>🌱 I’m currently learning<br>Advanced Angular concepts, system design principles, cloud services, backend frameworks, testing methodologies, and DevOps practices.<br>💬 Ask me about<br>Specific technologies, problem-solving approaches, development best practices, debugging techniques, and mentoring for early-stage developers.<br>⚡ Fun fact / Philosophy<br>I believe good software is built through disciplined work ethic, continuous learning, and respect for fundamentals. Clear thinking and clean code always stand the test of time.
+# 💫 About Me
+Hi, I'm **Bhooshan Pandre** 👋  
+🔭 I’m currently working at **Quadralyst Pvt. Ltd.** as a Software Developer.  
+💻 I build scalable web and mobile applications using **Angular, React, TypeScript, Ionic, and Firebase**, with a strong focus on clean architecture and reliable system behavior.  
+👯 I’m looking to collaborate on web applications, mobile apps, AI-assisted developer tools, and open-source initiatives.  
+🌱 I’m currently deepening my expertise in Zoneless Angular, system design principles, AI agent observability, and cloud services.  
+⚡ **Philosophy:** Clear thinking, disciplined work ethic, and clean code always stand the test of time.
 
-## Technical Writing
+## 🌐 Connect With Me
+- 💼 **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- ✍️ **DEV.to:** [dev.to/bhooshan_pandre_8a6eea540](https://dev.to)
+- 🌐 **Portfolio:** [bhooshan-pandre.web.app](https://web.app)
+- 📧 **Email:** [bhooshanpandre200@gmail.com](mailto:bhooshanpandre200@gmail.com)
 
-- [How I Built an Excel Bulk Upload Workflow for an Admin Panel](https://dev.to/bhooshan_pandre_8a6eea540/how-i-built-an-excel-bulk-upload-workflow-for-an-admin-panel-497e) — How I built a reusable Angular upload modal for the IIT Indore Physics admin panel, with Excel previews, row-level validation, and duplicate handling.
+## 💻 Tech Stack
+- **Frontend & Mobile:** Angular · React · AngularJS · Ionic · TypeScript · JavaScript · RxJS · HTML5 · CSS3 / SCSS
+- **Backend & Database:** Node.js · Firebase · MongoDB · REST APIs
+- **Tools, Package Managers & Observability:** Git · GitHub · NPM · Sentry · Vercel AI SDK
 
-## 🌐 Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhooshan-pandre-10793b237)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bhooshanpandre200@gmail.com)
-
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-### 📝 Featured Articles & Biography
-- 📖 [Who is Bhooshan Pandre? Biography & Developer Journey](https://bhooshan-pandre.blogspot.com/2026/11/who-is-bhooshan-pandre-biography.html)
-- 🚀 [From Telecom to Tech: My Journey as a Software Developer](https://medium.com/@bhooshanpandre200/from-telecom-to-tech-the-journey-of-software-developer-bhooshan-pandre-e4ccadb40b11?sharedUserId=bhooshanpandre200)
-- 🌐 [Official Portfolio](https://bhooshan-pandre.web.app)
-
----
-[![](https://visitcount.itsvg.in/api?id=bhooshanquadralyst&icon=0&color=0)](https://visitcount.itsvg.in)
-
+## 📝 Technical Writing & Featured Articles
+- [Zoneless Angular & Signals in Production: When to Use Signals vs. RxJS](https://dev.to) — Architectural guide on combining Signals for synchronous UI state with RxJS for async event streams.
+- [How I Built an Excel Bulk Upload Workflow for an Admin Panel](https://dev.to) — Reusable Angular upload modal built for the IIT Indore Physics admin panel with row-level validation and duplicate handling.
+- [Cutting AI Agent Latency by 46% Using Sentry Agent Tracing in TypeScript](https://dev.to) — Span-level trace optimization using `@sentry/node` and Vercel AI SDK.
+- [PulseFlow: Bio-Adaptive Focus & Burnout Guard](https://dev.to) — Privacy-first Electron desktop focus companion built with the Presage SmartSpectra SDK.
+- 📖 [Who is Bhooshan Pandre? Biography & Developer Journey](https://blogspot.com)
+- 🚀 [From Telecom to Tech: My Journey as a Software Developer](https://medium.com)
