@@ -17,6 +17,11 @@ Hi, I'm **Bhooshan Pandre** 👋
 - **Backend & Database:** Node.js · Firebase · MongoDB · REST APIs
 - **Tools, Package Managers & Observability:** Git · GitHub · NPM · Sentry · Vercel AI SDK
 
+## 📦 Open Source Packages
+- **[ngx-signal-debounce](https://www.npmjs.com/package/ngx-signal-debounce)**  
+  Lightweight, zero-dependency Angular utility to **debounce** and **throttle** Signals cleanly without RxJS boilerplate (Zoneless Angular compatible).  
+  `npm install ngx-signal-debounce`
+
 ## 📝 Technical Writing & Featured Articles
 - [Zoneless Angular & Signals in Production: When to Use Signals vs. RxJS](https://dev.to/bhooshan_pandre_8a6eea540/zoneless-angular-signals-in-production-when-to-use-signals-vs-rxjs-47al) — Architectural guide on combining Signals for synchronous UI state with RxJS for async event streams.
 - [How I Built an Excel Bulk Upload Workflow for an Admin Panel](https://dev.to/bhooshan_pandre_8a6eea540/how-i-built-an-excel-bulk-upload-workflow-for-an-admin-panel-497e) — Reusable Angular upload modal built for the IIT Indore Physics admin panel with row-level validation and duplicate handling.
