@@ -18,9 +18,9 @@ Hi, I'm **Bhooshan Pandre** 👋
 - **Tools, Package Managers & Observability:** Git · GitHub · NPM · Sentry · Vercel AI SDK
 
 ## 📝 Technical Writing & Featured Articles
-- [Zoneless Angular & Signals in Production: When to Use Signals vs. RxJS](https://dev.to) — Architectural guide on combining Signals for synchronous UI state with RxJS for async event streams.
-- [How I Built an Excel Bulk Upload Workflow for an Admin Panel](https://dev.to) — Reusable Angular upload modal built for the IIT Indore Physics admin panel with row-level validation and duplicate handling.
-- [Cutting AI Agent Latency by 46% Using Sentry Agent Tracing in TypeScript](https://dev.to) — Span-level trace optimization using `@sentry/node` and Vercel AI SDK.
-- [PulseFlow: Bio-Adaptive Focus & Burnout Guard](https://dev.to) — Privacy-first Electron desktop focus companion built with the Presage SmartSpectra SDK.
-- 📖 [Who is Bhooshan Pandre? Biography & Developer Journey](https://blogspot.com)
-- 🚀 [From Telecom to Tech: My Journey as a Software Developer](https://medium.com)
+- [Zoneless Angular & Signals in Production: When to Use Signals vs. RxJS](https://dev.to/bhooshan_pandre_8a6eea540/zoneless-angular-signals-in-production-when-to-use-signals-vs-rxjs-47al) — Architectural guide on combining Signals for synchronous UI state with RxJS for async event streams.
+- [How I Built an Excel Bulk Upload Workflow for an Admin Panel](https://dev.to/bhooshan_pandre_8a6eea540/how-i-built-an-excel-bulk-upload-workflow-for-an-admin-panel-497e) — Reusable Angular upload modal built for the IIT Indore Physics admin panel with row-level validation and duplicate handling.
+- [Cutting AI Agent Latency by 46% Using Sentry Agent Tracing in TypeScript](https://dev.to/bhooshan_pandre_8a6eea540/cutting-ai-agent-latency-by-46-using-sentry-agent-tracing-in-typescript-310f) — Span-level trace optimization using `@sentry/node` and Vercel AI SDK.
+- [PulseFlow: Bio-Adaptive Focus & Burnout Guard](https://dev.to/bhooshan_pandre_8a6eea540/pulseflow-bio-adaptive-focus-burnout-guard-powered-by-presage-smartspectra-sdk-4m) — Privacy-first Electron desktop focus companion built with the Presage SmartSpectra SDK.
+- 📖 [Who is Bhooshan Pandre? Biography & Developer Journey](https://bhooshan-pandre.blogspot.com/2026/11/who-is-bhooshan-pandre-biography.html)
+- 🚀 [From Telecom to Tech: My Journey as a Software Developer]([https://medium.com](https://medium.com/@bhooshanpandre200/from-telecom-to-tech-the-journey-of-software-developer-bhooshan-pandre-e4ccadb40b11))
