@@ -18,6 +18,10 @@ Hi, I'm **Bhooshan Pandre** 👋
 - **Tools, Package Managers & Observability:** Git · GitHub · NPM · Sentry · Vercel AI SDK
 
 ## 📦 Open Source Packages
+- **[mcp-token-guard](https://www.npmjs.com/package/mcp-token-guard)**  
+  Zero-dependency token budget guard, JSON/log compressor, and cost estimator for **MCP servers, AI Agents, and LLM contexts** (Library + CLI).  
+  `npx mcp-token-guard <file>`
+
 - **[ngx-signal-debounce](https://www.npmjs.com/package/ngx-signal-debounce)**  
   Lightweight, zero-dependency Angular utility to **debounce** and **throttle** Signals cleanly without RxJS boilerplate (Zoneless Angular compatible).  
   `npm install ngx-signal-debounce`
