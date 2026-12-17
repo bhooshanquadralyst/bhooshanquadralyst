@@ -23,4 +23,4 @@ Hi, I'm **Bhooshan Pandre** 👋
 - [Cutting AI Agent Latency by 46% Using Sentry Agent Tracing in TypeScript](https://dev.to/bhooshan_pandre_8a6eea540/cutting-ai-agent-latency-by-46-using-sentry-agent-tracing-in-typescript-310f) — Span-level trace optimization using `@sentry/node` and Vercel AI SDK.
 - [PulseFlow: Bio-Adaptive Focus & Burnout Guard](https://dev.to/bhooshan_pandre_8a6eea540/pulseflow-bio-adaptive-focus-burnout-guard-powered-by-presage-smartspectra-sdk-4m) — Privacy-first Electron desktop focus companion built with the Presage SmartSpectra SDK.
 - 📖 [Who is Bhooshan Pandre? Biography & Developer Journey](https://bhooshan-pandre.blogspot.com/2026/11/who-is-bhooshan-pandre-biography.html)
-- 🚀 [From Telecom to Tech: My Journey as a Software Developer]([https://medium.com](https://medium.com/@bhooshanpandre200/from-telecom-to-tech-the-journey-of-software-developer-bhooshan-pandre-e4ccadb40b11))
+- 🚀 [From Telecom to Tech: My Journey as a Software Developer](https://medium.com/@bhooshanpandre200/from-telecom-to-tech-the-journey-of-software-developer-bhooshan-pandre-e4ccadb40b11)
