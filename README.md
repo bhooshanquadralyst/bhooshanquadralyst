@@ -7,7 +7,7 @@ Hi, I'm **Bhooshan Pandre** 👋
 ⚡ **Philosophy:** Clear thinking, disciplined work ethic, and clean code always stand the test of time.
 
 ## 🌐 Connect With Me
-- 💼 **LinkedIn:** [https://linkedin.com](https://www.linkedin.com/in/bhooshan-pandre-10793b237/)
+- 💼 **LinkedIn:** [https://linkedin.com](https://www.linkedin.com/in/bhooshan-pandre/)
 - ✍️ **DEV.to:** [dev.to/bhooshan_pandre_8a6eea540](https://dev.to/bhooshan_pandre_8a6eea540)
 - 🌐 **Portfolio:** [bhooshan-pandre.web.app](https://bhooshan-pandre.web.app/)
 - 📧 **Email:** [bhooshanpandre200@gmail.com](mailto:bhooshanpandre200@gmail.com)
